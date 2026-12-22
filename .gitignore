@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv-review/
+case_*/
+*.sqlite3
+*.sqlite3-*
+.writer
+run_*/
+export_*/
+.pending_*/
+*.dd
+*.img
+ForensicScope_*_Evidence*/
+*.zip
