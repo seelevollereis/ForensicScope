@@ -1,4 +1,4 @@
-# ForensicScope 第 8 步 · 案件管理与运行历史
+# ForensicScope · 案件管理与运行历史
 
 **从这里开始**　Windows 下在项目根目录运行以下命令。新环境的安装步骤见文末。若需要在重启后继续查看结果，请在打开镜像前创建或打开案件。
 
@@ -14,7 +14,7 @@ $appPython = (Resolve-Path -LiteralPath '.\.venv\Scripts\python.exe').Path
 | 导出摘要 | 案号可选，按需要填写编制人 | 运行绑定的案号及分析员只读，可另填编制人 |
 | 退出再开 | 已发布文件仍保留，软件没有可查询的历史库 | 通过原案件目录重新查询，可离线导出 |
 
-## 第 8 步快速复验
+## 快速复验
 
 1. 选 **Case → New Case**，填写 **Case reference** 和 **Analyst**，说明可以留空。在镜像目录外选择一个本地父目录，确认 **Case folder** 预览后创建。不同案件可以使用同一显示案号，以目录中的完整编号区分。
 2. 用 **Open Image** 打开 Assignment 1 的工作镜像副本。基准建立后，选择 **Verify Again**，待显示 `Match` 再进入 **Root Directory → Read Root Directory**。选中 `?SB_TEST.PDF` 并点击 **Recover Selected**。看到 `History saved` 后记录运行编号。
